@@ -10,7 +10,7 @@
 		"eslint-plugin-import": "^2.22.1",
 		"eslint-plugin-node": "^11.1.0",
 		"eslint-plugin-promise": "^4.3.1",
-		"parcel": "^2.11.0",
+		"parcel": "^2.16.4",
 		"parcel-resolver-ignore": "^2.2.0",
 		"process": "^0.11.10",
 		"stylelint": "^15.6.0",
